@@ -15,11 +15,11 @@
 * Time-series database
 
 **NORTH STAR**
-Go to SG dashboard.
-P&L definition? Multi-currency support?
-At a minimum, a domain-driven modular monolith.
-Factorization of client referential data.
-Hardcoded values or configuration exposed to the user via documentation or website.
+* Go to SG dashboard.
+* P&L definition? Multi-currency support?
+* At a minimum, a domain-driven modular monolith.
+* Factorization of client referential data.
+* Hardcoded values or configuration exposed to the user via documentation or website.
 
 **QUALITY**
 * Refactored LD full-service code.
