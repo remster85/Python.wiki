@@ -2,7 +2,9 @@
 * Compute service with synchronous processing for quick jobs, asynchronous otherwise.
 * Documentation of the factories.
 * Fix the slowness of unique value select distinct queries.
+* Data lineage 
 * WebSocket for compute tasks.
+
 
 **DEVOPS EXCELLENCE**
 * Pull request testing + Sonar.
@@ -10,6 +12,8 @@
 * Harbor (likely for container management).
 
 **PERFORMANCE EFFICIENCY**
+* Fix the slowness of unique value select distinct queries.
+* Distributed cache
 * Optimize batch memory consumption (streaming?).
 * Partitions.
 * Time-series database
