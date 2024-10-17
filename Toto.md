@@ -32,3 +32,4 @@
 * Go to the data lake.
 * Time-series database.
 * Distributed cache.
+* Event driven (new pnl, new file, input down, pnl validated ?)
